@@ -25,6 +25,7 @@ Development Stack
 
     Frontend: Next.js, React, Shadcn, TypeScript
     Backend: Sanity, Node.js, Express.js
+    Payment system: Stripe,Paystack
     Deployment: Vercel, Heroku, MongoDB Atlas
 
 Conclusion
